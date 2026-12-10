@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ONE INDIA ENTERPRISES - Industrial drum manufacturing and packaging solutions in Kanjikode, Palakkad, Kerala.">
+    <meta name="keywords" content="Industrial Drums, Steel Drums, HDPE Drums, Drum Manufacturing, Palakkad">
+    <meta name="author" content="Website Developer">
+    <title>ONE INDIA ENTERPRISES | Industrial Drum Manufacturing</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background: #f4f6f9;
+        }
+
+        header {
+            background: #1a365d;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h1 {
+            font-size: 1.65rem;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: #63b3ed; }
+
+        .hero {
+            background:
+                linear-gradient(rgba(26, 54, 93, 0.88), rgba(26, 54, 93, 0.88)),
+                url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=85')
+                center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 110px 20px;
+        }
+
+        .hero h2 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 750px;
+            margin: 0 auto 30px;
+            color: #e2e8f0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #dd6b20;
+            color: white;
+            padding: 13px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover { background: #c05621; }
+
+        section {
+            padding: 65px 5%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #1a365d;
+            margin-bottom: 35px;
+        }
+
+        .about-text {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+            font-size: 1.08rem;
+            color: #555;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            border-top: 4px solid #1a365d;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            color: #1a365d;
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+
+        .card p { color: #666; }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            background: white;
+            padding: 35px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .contact-info h3,
+        .inquiry-form h3 {
+            color: #1a365d;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            margin-bottom: 15px;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-info a {
+            color: #2b6cb0;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover { text-decoration: underline; }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 15px;
+            border: 1px solid #cbd5e0;
+            border-radius: 5px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        form input:focus,
+        form textarea:focus { border-color: #3182ce; }
+
+        form textarea { resize: vertical; }
+
+        form button {
+            width: 100%;
+            background: #1a365d;
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        form button:hover { background: #2c5282; }
+
+        footer {
+            background: #1a202c;
+            color: #cbd5e0;
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        .developer-credit {
+            margin-top: 8px;
+            font-size: 0.85rem;
+            color: #a0aec0;
+        }
+
+        .developer-credit span { color: #63b3ed; }
+
+        @media (max-width: 650px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            header h1 { font-size: 1.4rem; }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero { padding: 80px 18px; }
+            .hero p { font-size: 1rem; }
+            section { padding: 45px 5%; }
+            .section-title { font-size: 1.7rem; }
+            .contact-container { padding: 22px; }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>ONE INDIA ENTERPRISES</h1>
+        <nav aria-label="Main navigation">
+            <a href="#about">About Us</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h2>Industrial Drum Manufacturing &amp; Solutions</h2>
+            <p>
+                High-durability industrial drums manufactured to meet
+                quality and safety requirements in Kanjikode, Palakkad.
+            </p>
+            <a href="#contact" class="btn">Request a Quote</a>
+        </div>
+
+        <section id="about">
+            <h2 class="section-title">About Us</h2>
+            <p class="about-text">
+                Located in Kanjikode, Palakkad,
+                <strong>ONE INDIA ENTERPRISES</strong> specializes in
+                manufacturing robust and reliable drums for chemical,
+                agricultural, food, and industrial packaging needs.
+                We focus on product quality, reliable service, timely
+                delivery, and bulk supply requirements across Kerala
+                and neighboring states.
+            </p>
+        </section>
+
+        <section id="products">
+            <h2 class="section-title">Our Products</h2>
+            <div class="products-grid">
+                <div class="card">
+                    <h3>MS / Steel Drums</h3>
+                    <p>
+                        Heavy-duty mild steel drums, available in Open Top
+                        and Tight Head designs, suitable for chemicals,
+                        oils, and industrial liquids.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>HDPE Plastic Drums</h3>
+                    <p>
+                        Corrosion-resistant plastic drums available in
+                        multiple capacities for storage and transportation
+                        requirements.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Custom Industrial Barrels</h3>
+                    <p>
+                        Customized sizing, inner coating, and branding
+                        options tailored to your business requirements.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Contact &amp; Location</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>
+                        <strong>Company:</strong><br>
+                        ONE INDIA ENTERPRISES
+                    </p>
+                    <p>
+                        <strong>Address:</strong><br>
+                        Bldg No 10/286, Pudhussery, Kozhipara P.O.,
+                        Kanjikode, Palakkad - 678557, Kerala, India
+                    </p>
+                    <p>
+                        <strong>Email:</strong><br>
+                        <a href="mailto:oneindia515@gmail.com">oneindia515@gmail.com</a>
+                    </p>
+                    <p>
+                        <strong>Phone:</strong><br>
+                        +91 XXXXX XXXXX
+                    </p>
+                </div>
+
+                <div class="inquiry-form">
+                    <h3>Send an Inquiry</h3>
+                    <form action="mailto:oneindia515@gmail.com" method="post" enctype="text/plain">
+                        <input
+                            type="text"
+                            name="Name"
+                            placeholder="Your Name / Company Name"
+                            required
+                        >
+                        <input
+                            type="tel"
+                            name="Phone"
+                            placeholder="Phone Number"
+                            required
+                        >
+                        <input
+                            type="email"
+                            name="Email"
+                            placeholder="Email Address"
+                        >
+                        <textarea
+                            name="Requirement"
+                            rows="5"
+                            placeholder="Drum type, size, and quantity required..."
+                            required
+                        ></textarea>
+                        <button type="submit">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ONE INDIA ENTERPRISES. All Rights Reserved.</p>
+        <p class="developer-credit">
+            Website Designed &amp; Developed by <span>YOUR NAME</span>
+        </p>
+    </footer>
+</body>
+</html>
